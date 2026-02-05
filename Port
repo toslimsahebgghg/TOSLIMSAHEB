@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Toslim Saheb | Excel Freelancer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f6f8;
+animation: fadeIn 1.2s ease-in;
+}
+
+@keyframes fadeIn{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+header{
+background:#1f3c88;
+color:white;
+padding:40px;
+text-align:center;
+animation: slideDown 1s ease;
+}
+
+@keyframes slideDown{
+from{transform:translateY(-40px); opacity:0;}
+to{transform:translateY(0); opacity:1;}
+}
+
+section{
+max-width:900px;
+margin:20px auto;
+background:white;
+padding:25px;
+border-radius:8px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+animation: slideUp 1s ease;
+}
+
+@keyframes slideUp{
+from{transform:translateY(40px); opacity:0;}
+to{transform:translateY(0); opacity:1;}
+}
+
+h2{color:#1f3c88;}
+
+.button{
+display:inline-block;
+margin-top:10px;
+padding:10px 18px;
+background:#1f3c88;
+color:white;
+text-decoration:none;
+border-radius:5px;
+transition: all 0.3s ease;
+}
+
+.button:hover{
+background:#162d63;
+transform: scale(1.05);
+}
+
+footer{
+text-align:center;
+padding:15px;
+color:#666;
+animation: fadeIn 2s ease;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Toslim Saheb</h1>
+<p>Excel Freelancer | Data Analysis & Reporting</p>
+</header>
+
+<section>
+<h2>About Me</h2>
+<p>
+I am an Excel Freelancer helping businesses and individuals manage,
+analyze, and visualize data using Microsoft Excel.
+<br><br>
+I specialize in dashboards, automated reports, data cleaning,
+expense tracking, sales analysis, and attendance systems.
+</p>
+</section>
+
+<section>
+<h2>Skills</h2>
+<ul>
+<li>Advanced Excel (Formulas & Functions)</li>
+<li>Pivot Tables & Dashboards</li>
+<li>Data Cleaning & Formatting</li>
+<li>Sales & Expense Reports</li>
+<li>Attendance Tracking Systems</li>
+</ul>
+</section>
+
+<section>
+<h2>Portfolio (Excel Samples)</h2>
+<ul>
+<li>Sales Dashboard (Excel)</li>
+<li>Expense Tracker</li>
+<li>Attendance Management Sheet</li>
+</ul>
+
+<a class="button" href="https://drive.google.com/YOUR_LINK" target="_blank">
+View Excel Samples
+</a>
+</section>
+
+<section>
+<h2>Certifications</h2>
+<ul>
+<li>Advanced Diploma in IT Application – NBCE</li>
+<li>Excel Training Certificate</li>
+</ul>
+</section>
+
+<section>
+<h2>Contact</h2>
+<p>Email: <strong>primedexter12@gmail.com</strong></p>
+<p>Available for freelance Excel projects</p>
+</section>
+
+<footer>
+© 2026 Toslim Saheb | Excel Freelancer
+</footer>
+
+</body>
+</html>
